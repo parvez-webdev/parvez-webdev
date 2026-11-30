@@ -15,7 +15,7 @@
   <a href="mailto:parvezalam.web@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://parvez-webdev.github.io/ecobazer/">
+  <a href="https://parvez-webdev.github.io/parvez-alam-portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-EcoBazer%20-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
@@ -183,7 +183,7 @@ development skills.
   <img src="https://img.shields.io/badge/GitHub-Parvez--WebDev-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="https://parvez-webdev.github.io/ecobazer/">
+<a href="https://parvez-webdev.github.io/parvez-alam-portfolio/">
   <img src="https://img.shields.io/badge/Portfolio-Sultan_Lux-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
